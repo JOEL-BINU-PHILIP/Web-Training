@@ -1,7 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterLink } from '@angular/router';
-import { UserService } from '../../services/user.service';
+import { UserService, User } from '../../services/user';
 
 @Component({
   selector: 'app-user-list',

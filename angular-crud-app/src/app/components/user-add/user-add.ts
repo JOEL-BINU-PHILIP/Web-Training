@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { UserService } from '../../services/user.service';
+import { UserService, User } from '../../services/user';
+
 
 @Component({
   selector: 'app-user-add',

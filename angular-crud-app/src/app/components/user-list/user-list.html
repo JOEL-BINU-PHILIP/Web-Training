@@ -1,12 +1,25 @@
 <h2>User List</h2>
 
 <table border="1">
-  <tr *ngFor="let user of users">
-    <td>{{ user.name }}</td>
-    <td>{{ user.email }}</td>
-    <td>
-      <a [routerLink]="['/edit', user.id]">Edit</a>
-      <button (click)="deleteUser(user.id)">Delete</button>
-    </td>
-  </tr>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let user of users">
+      <td>{{ user.name }}</td>
+      <td>{{ user.email }}</td>
+      <td>
+        <a [routerLink]="['/edit', user.id]">Edit</a>
+        <button (click)="deleteUser(user.id)">Delete</button>
+      </td>
+    </tr>
+  </tbody>
 </table>
+
+<div *ngIf="users.length === 0">
+  <p>No users found. </p>
+</div>
