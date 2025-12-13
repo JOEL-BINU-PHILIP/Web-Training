@@ -1,1 +1,12 @@
-<p>user-list works!</p>
+<h2>User List</h2>
+
+<table border="1">
+  <tr *ngFor="let user of users">
+    <td>{{ user.name }}</td>
+    <td>{{ user.email }}</td>
+    <td>
+      <a [routerLink]="['/edit', user.id]">Edit</a>
+      <button (click)="deleteUser(user.id)">Delete</button>
+    </td>
+  </tr>
+</table>
